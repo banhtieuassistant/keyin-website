@@ -81,6 +81,17 @@
       .btn-ghost:hover { border-color:var(--ink-2); }
       .req-line { font-size:14px; color:var(--muted); }
 
+      /* Quảng cáo Zhong — bàn phím iPhone của 88's Technologies */
+      .zhong-ad { margin:26px 0 6px; text-align:left; background:var(--surface); border:1px solid var(--line-strong); border-radius:16px; padding:22px 24px; display:flex; align-items:center; gap:20px; flex-wrap:wrap; box-shadow:0 10px 30px rgba(20,22,30,.08); }
+      .zhong-icon { width:58px; height:58px; border-radius:14px; background:var(--ink); color:var(--bg); display:grid; place-items:center; font-size:30px; font-weight:700; line-height:1; flex:none; }
+      .zhong-copy { flex:1 1 340px; min-width:0; }
+      .zhong-badge { display:inline-flex; align-items:center; font-size:12.5px; font-weight:700; color:var(--warn-ink); background:var(--warn-bg); border:1px solid var(--warn-line); padding:3px 10px; border-radius:999px; margin-bottom:8px; }
+      .zhong-copy h2 { font-size:22px; line-height:1.25; letter-spacing:-.015em; margin:0 0 6px; font-weight:750; }
+      .zhong-copy p { margin:0; color:var(--ink-2); font-size:15.5px; line-height:1.55; }
+      .zhong-copy p strong { color:var(--ink); }
+      .zhong-btn { flex:none; white-space:nowrap; }
+      @media (max-width:640px){ .zhong-ad{padding:18px; gap:14px} .zhong-btn{width:100%; justify-content:center} }
+
       /* Video / GIF lên trên */
       .video-block { margin:28px 0 8px; text-align:left; }
       .gif-frame { position:relative; border:1px solid var(--line-strong); border-radius:14px; overflow:hidden; box-shadow:var(--shadow); background:#fff; }
@@ -178,6 +189,17 @@
             <a class="btn btn-ghost" href="https://github.com/tuoitrevohoc/KeyIn">GitHub</a>
           </div>
           <p class="req-line" data-i18n="req-line">macOS: Apple Silicon · macOS 26.0 trở lên &nbsp;·&nbsp; Windows: 10/11</p>
+        </div>
+
+        <!-- Quảng cáo Zhong: KeyIn chỉ có trên máy tính, gõ tiếng Trung trên iPhone thì dùng Zhong -->
+        <div class="zhong-ad">
+          <div class="zhong-icon zh" aria-hidden="true">中</div>
+          <div class="zhong-copy">
+            <span class="zhong-badge" data-i18n="zhong-badge">Trên iPhone · iOS</span>
+            <h2 data-i18n="zhong-h">Gõ tiếng Trung trên điện thoại? Đã có Zhong</h2>
+            <p data-i18n="zhong-p">KeyIn dành cho <strong>Mac &amp; Windows</strong>. Trên iPhone, hãy gõ tiếng Trung bằng <strong>Zhong</strong> — bàn phím Pinyin của 88's Technologies Inc, <strong>miễn phí trên App Store</strong>.</p>
+          </div>
+          <a class="btn btn-primary zhong-btn" href="https://88tech.app" target="_blank" rel="noopener" data-i18n="zhong-cta">Xem Zhong tại 88tech.app →</a>
         </div>
 
         <!-- Video giới thiệu — đưa lên trên -->
@@ -329,6 +351,10 @@
           'cta-mac': 'Download for macOS',
           'cta-win': 'Download for Windows',
           'req-line': 'macOS: Apple Silicon · macOS 26.0 or later &nbsp;·&nbsp; Windows: 10/11',
+          'zhong-badge': 'On iPhone · iOS',
+          'zhong-h': 'Typing Chinese on your phone? Try Zhong',
+          'zhong-p': 'KeyIn is for <strong>Mac &amp; Windows</strong>. On iPhone, type Chinese with <strong>Zhong</strong> — the Pinyin Chinese keyboard from 88\'s Technologies Inc, <strong>free on the App Store</strong>.',
+          'zhong-cta': 'Discover Zhong at 88tech.app →',
           'fig-cap': 'A 30-second look at KeyIn: English, Vietnamese and Chinese typed in one flow, with no switching key. <strong>Click the image to watch the video with sound.</strong>',
           'chip-en-p': 'Type it straight, just like normal.',
           'chip-vi-p': 'All the Vietnamese accents and tone marks.',
